@@ -13,6 +13,18 @@ server.use(express.static("public"));
 const PRIVATE_KEY = fs.readFileSync('./keys/student_private.pem', 'utf8');
 const SEED = fs.readFileSync('./data/seed.txt', 'utf8').trim()
 
+server.get('/', (req, res) => {
+    res.status(200).json({
+        project_name: "Build Secure PKI-Based 2FA Microservice with Docker",
+        status: "Running",
+        available_routes: [
+            "GET /health",
+            "POST /decrypt-seed",
+            "GET /generate-2fa",
+            "POST /verify-2fa",
+        ]
+    })
+})
 
 server.get('/health', (req, res) => {
     return res.status(200).send({

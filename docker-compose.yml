@@ -15,13 +15,10 @@ services:
       TZ: UTC
 
     volumes:
-      # Persistent seed storage
       - seed-data:/data
 
-      # Cron output logs
       - cron-output:/cron
 
-      # Mount key files (read-only)
       - ./keys/student_private.pem:/usr/src/app/keys/student_private.pem:ro
       - ./keys/student_public.pem:/usr/src/app/keys/student_public.pem:ro
       - ./keys/instructor_public.pem:/usr/src/app/keys/instructor_public.pem:ro
