@@ -1,0 +1,7 @@
+
+node_modules
+
+keys/encrypted_seed.txt
+
+.env
+.idea
