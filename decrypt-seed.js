@@ -28,5 +28,4 @@ const decryptSeed = async (encrypted_seed) => {
         throw err;
     }
 };
-
 export default decryptSeed;

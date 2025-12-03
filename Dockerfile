@@ -31,7 +31,6 @@ RUN chmod 0644 /etc/cron.d/2fa-cron && \
 
 RUN chmod +x /usr/src/app/scripts/log_2fa_cron.js
 
-
 RUN mkdir -p /data /cron && chmod 755 /data /cron
 VOLUME ["/data", "/cron"]
 
